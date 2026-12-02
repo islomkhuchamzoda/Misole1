@@ -136,4 +136,177 @@ byte A = 123;
 bool f1 = A / 100 != A / 10 % 10;
 bool f2 = A / 100 != A % 10; 
 bool f3 =  A / 10 % 10 != A % 10;
-Console.WriteLine($"{f1},{f2},{f3}");*/
+Console.WriteLine($"{f1},{f2},{f3}");
+//21
+
+byte A = 123;
+
+bool f1 = A / 100 != A / 10 % 10;
+bool f2 = A / 100 != A % 10; 
+bool f3 =  A / 10 % 10 != A % 11;
+Console.WriteLine($"{f1},{f2},{f3}");
+//22
+
+bute n = 123;
+
+int a = n / 100;
+int b = n / 10 % 10;
+int c = n % 10;
+bool f1  = (a < b && b < c) || (a > b && b > c);
+Console.WriteLine(f1);
+//23
+
+var n = 1221;
+
+int a = n / 1000;
+int b = n / 100 % 10;
+int c = n / 10 % 10;
+int d = n % 10;
+
+bool f1 = a == d && b == c;
+
+Console.WriteLine(f1);
+//24
+
+byte A = 15;
+byte B = 25;
+byte C = 30;
+
+double D = B * B - 4 * A * C;
+
+Console.WriteLine(D >= 0);
+//25
+
+var x = -3.5;
+byte y = 5;
+bool f1 = x < 0 &&  y > 0;
+Console.WriteLine(f1);
+//26
+
+var x = 3;
+byte y = 5;
+bool f1 = x > 0 && y < 0;
+Console.WriteLine(f1);
+//27
+
+var x = -3;
+byte y = 5;
+bool f1 = x < 0 && y > 0;
+bool f2 = x < 0 && y < 0;
+Console.WriteLine($"{f1}, {f2}");
+//28
+
+var x = 3;
+byte y = 5;
+
+bool f1 = (x > 0 && y > 0) || (x < 0 && y < 0);
+Console.WriteLine(f1);
+//29 
+
+var x = 6.1; 
+var y = 3.3;
+byte x1=5;
+byte x2=6;
+byte y1=5;
+byte y2=6;
+bool f1 = (x > x1) && (x < x2) && (y < y1) && (y > y2) ;
+Console.WriteLine(f1);
+//30
+
+byte a = 5; 
+byte b = 5;
+byte c = 5;
+bool f1 = a == b && a == c;
+Console.WriteLine(f1);
+//31
+
+byte a = 5; 
+byte b = 5;
+byte c = 5;
+
+bool f1 =  a == b || a == c || b == c;
+Console.WriteLine(f1);*/
+//32
+
+byte a = 3;
+byte b = 4;
+byte c = 5;
+
+bool f1 = Math.Pow(a, 2) + Math.Pow(b, 2) == Math.Pow(c, 2) ||
+          Math.Pow(a, 2) + Math.Pow(c, 2) == Math.Pow(b, 2) ||
+          Math.Pow(b, 2) + Math.Pow(c, 2) == Math.Pow(a, 2);
+
+Console.WriteLine(f1); 
+//33
+
+/* byte a = 3;
+byte b = 4;
+byte c = 5;
+
+bool f1 =  a + b > c && a + c > b && b + c > a;
+Console.WriteLine(f1);
+//34
+
+byte x = 10;
+byte y = 10;
+
+bool f1 = (x + y) % 2 == 1;
+Console.WriteLine(f1);
+//35
+
+byte x1 = 1;
+byte x2 = 2;
+byte y1 = 3;
+byte y2 = 4;
+
+bool f1 = (x1 + y1) % 2 == (x2 + y2) % 2;
+Console.WriteLine(f1);
+//36
+
+byte x1 = 2;
+byte x2 = 2;
+byte y1 = 3;
+byte y2 = 4;
+
+bool  f1 = x1 == x2 || y1 == y2;
+Console.WriteLine(f1);
+//37
+
+byte x1 = 2;
+byte x2 = 2;
+byte y1 = 3;
+byte y2 = 4;
+ 
+bool f1 =   Math.Abs(x1 - x2) <= 1 && Math.Abs(y1 - y2) <= 1;
+Console.WriteLine(f1);
+//38
+
+byte x1 = 2;
+byte x2 = 2;
+byte y1 = 4;
+byte y2 = 4;
+
+ bool f2 = Math.Abs(x1 - x2) == Math.Abs(y1 - y2);
+
+Console.WriteLine(f2);
+//39 
+
+byte x1 = 5;
+byte x2 = 4;
+byte y1 = 2;
+byte y2 = 4;
+
+bool f2 = x1 == x2 || y1 == y2 || Math.Abs(x1 - x2) == Math.Abs(y1 - y2);
+Console.WriteLine(f2);
+
+//40 
+
+byte x1 = 5;
+byte x2 = 2;
+byte y1 = 2;
+byte y2 = 2;
+
+bool f2 = Math.Abs(x1 - x2) == 2 && Math.Abs(y1 - y2) == 1 ||
+          Math.Abs(x1 - x2) == 1 && Math.Abs(y1 - y2) == 2;
+Console.WriteLine(f2);*/
+
