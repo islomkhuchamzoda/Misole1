@@ -225,17 +225,15 @@ byte b = 5;
 byte c = 5;
 
 bool f1 =  a == b || a == c || b == c;
-Console.WriteLine(f1);*/
+Console.WriteLine(f1);
 //32
 
 byte a = 3;
 byte b = 4;
 byte c = 5;
 
-bool f1 = Math.Pow(a, 2) + Math.Pow(b, 2) == Math.Pow(c, 2) ||
-          Math.Pow(a, 2) + Math.Pow(c, 2) == Math.Pow(b, 2) ||
-          Math.Pow(b, 2) + Math.Pow(c, 2) == Math.Pow(a, 2);
-
+bool f1 = Math.Pow(a, 2) + Math.Pow(b, 2) == Math.Pow(c, 2);
+    
 Console.WriteLine(f1); 
 //33
 
