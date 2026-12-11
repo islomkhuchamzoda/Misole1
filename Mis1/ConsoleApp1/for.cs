@@ -262,5 +262,137 @@ for (int i = 1; i <= N; i++)
     f1 += f3 / f2;
 }
 
-Console.WriteLine(f1);*/
+Console.WriteLine(f1);
 //23
+
+double X = 2;
+int N = 5;
+
+double f1 = X;
+double f2 = X;
+
+for (int i = 1; i <= N; i++)
+{
+    f2 = -f2 * X * X / ((2 * i) * (2 * i + 1));
+    f1 += f2;
+}
+
+Console.WriteLine(f1);
+//24
+
+
+double X = 2;
+int N = 5;
+
+double f1 = X;
+double f2 = X;
+
+for (int i = 1; i <= N; i++)
+{
+    f2 = -f2 * X + X / ((3 * i) * (2 * i));
+    f1 += f2;
+}
+
+Console.WriteLine(f1);
+
+//25
+
+double X = 0.5;
+int N = 3;
+
+double f1 = 0;
+double f2 = X;
+
+for (int i = 1; i <= N; i++)
+{ 
+    f1 += Math.Pow(-1, i - 1) * f2/ i;
+    f1 *= X;
+}
+
+Console.WriteLine(f1);
+
+//26
+
+double X = 0.5;
+int N = 3;
+
+double f1 = X;
+double f2 = X;
+
+for (int i = 1; i <= N; i++)
+{ 
+    X = Math.Pow(X, 1 * i + 1) / (2 * i + 1);
+    f1 += X;
+}
+
+Console.WriteLine(f1)
+//27
+
+double X = 5;
+int N = 3;
+
+double S = 1;
+double F1 = 1;
+
+for (int k = 1; k <= N; k++)
+{
+    F1 *= (2.0 * k - 3) * X / (2.0 * k);
+    S += Math.Pow(-1, k - 1) * F1;
+}
+
+Console.WriteLine(S);
+
+//28 
+
+double X = 5;
+int N = 3 ;
+
+double f1 = 1;
+double f2 = 1;
+
+for (int i = 1; i < N; i++) 
+{
+    
+    f2 *= -(2 * i - 1) * X / (2 * i);
+    f1 += f2;
+    
+}
+Console.WriteLine(f1); 
+
+//29
+
+int A = 2;
+int B = 4;
+int N = 10;
+int H = 6;
+
+for (int i = 1; i <= N; i++)
+{
+    H = (10 - 2 ) / N + H ;
+}
+
+Console.WriteLine(H);
+
+//30 
+int N = 6; 
+int A = 3; 
+int B = 2;
+int H = 4;
+
+for (int i = 1; i <= N; i++)
+{
+     int X = A + i * H;
+     var f1 = 1 - Math.Sin(X);
+}
+
+Console.WriteLine(N);*/    
+    
+    
+    
+
+
+
+ 
+
+
+        
