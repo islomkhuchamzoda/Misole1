@@ -1,7 +1,6 @@
 ﻿/*
 //1
 int n=4;
-int k=3;
 for (int i = 0; i < n; i++)
 {
     Console.WriteLine(n);
@@ -400,8 +399,166 @@ for (int i = 1; i <= N; i++)
     var f1 = 1 - Math.Sin(X);
 }
 
-Console.WriteLine(N);*/
+Console.WriteLine(N);
 //31
+
+int n = 5;
+double a = 2;
+
+for (int i = 0; i <= n; i++)
+{
+    a = 2 + 1 / a;
+    Console.WriteLine(a);
+}
+//32
+int n = 5;
+double a = 2;
+for (int i = 1; i <= n; i++)
+{
+    a = (a + 1) / i;
+    Console.WriteLine(a);
+}
+//33
+ 
+int n = 5;
+int f1 = 1;
+int f2 = 2;
+
+for (int i = 1; i <= n ; i++)
+{
+    int f3 = f1 + f2;
+    f1 = f2;
+    f2 = f3;
+}
+
+Console.WriteLine(f1);
+Console.WriteLine(f2);
+
+//34
+
+int n = 5;
+
+double f1 = 1;
+double f2 = 1;
+
+for (int i = 3; i <= n; i++)
+{
+    double f = ( f1 + 2 * f2 ) / i;
+    f1 = f2;
+    f2 = f;
+}
+
+Console.WriteLine(f1);
+Console.WriteLine(f2);
+//35
+
+int n = 5;
+
+int a1 = 1;
+int a2 = 2;
+int a3 = 3;
+
+for (int i = 4; i <= n ; i++)
+{
+    int a = a3 + a2 - 2 * a1;
+    a1 = a2;
+    a2 = a3;
+    a3 = a;
+    Console.WriteLine(a);
+    
+}
+
+//35
+
+int n = 5;
+
+int a1 = 1;
+int a2 = 2;
+int a3 = 3;
+
+for (int i = 4; i <= n ; i++)
+{
+    int a = a3 - a2 - 2 * a1;
+    a1 = a2;
+    a2 = a3;
+    a3 = a;
+}
+
+Console.WriteLine(a1);
+Console.WriteLine(a2);
+Console.WriteLine(a3);
+
+//36
+
+int n = 5;
+int k = 2;
+
+double f1 = 0;
+
+for (int i = 1; i <= n; i++)
+{
+    double f2 = 1;
+    for (int j = 1; j <=k; j++)
+    {
+        f2 *= i;
+    }
+    f1 += f2;
+}
+
+Console.WriteLine(f1);
+
+//37 
+
+int n = 5;
+
+double f1 = 0;
+
+for (int i = 1; i <= n; i++)
+{
+    f1 += Math.Pow(i, n - i + 1);
+}
+
+Console.WriteLine(f1);
+
+//38 
+
+int n = 5;
+
+double f1 = 0;
+
+for (int i = 1; i <= n; i++)
+{
+  f1 += Math.Pow(i, n - i + 1);  
+}
+
+Console.WriteLine(f1);
+
+//39 
+
+int n = 3;
+int b = 5;
+
+for (int i = n; i <=b; i++)
+{
+    for (int j = 1; j <= i ; j++)
+    {
+        Console.WriteLine(i);
+    }
+}
+//40 
+
+int a = 3;
+int b = 6;
+for (int i = a; i <= b; i++)
+{
+    for (int j = 1; j <= i - a - 1 ; j++)
+    {
+        Console.WriteLine(i);
+    }
+    
+}*/
+
+
 
 
 
