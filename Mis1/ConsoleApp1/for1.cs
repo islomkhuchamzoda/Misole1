@@ -360,6 +360,7 @@ for (int i = 1; i <= n; i++)
 
 Console.WriteLine(f1);
 
+//29
 int a1 = 8;
 int a2 = 5;
 int a3 = 3;
@@ -372,7 +373,7 @@ for (int i = 1; i <= a1; i++)
 Console.WriteLine(a4);
 
 
-//29 
+//30
 
 int f1 = 6;
 int f2 = 4;
@@ -386,20 +387,7 @@ for (int i = 1; i <= f1; i++)
 }
 
 Console.WriteLine(f1);
-//30 
 
-int N = 6; 
-int A = 3; 
-int B = 2;
-int H = 4;
-
-for (int i = 1; i <= N; i++)
-{
-    int X = A + i * H;
-    var f1 = 1 - Math.Sin(X);
-}
-
-Console.WriteLine(N);
 //31
 
 int n = 5;
@@ -468,7 +456,7 @@ for (int i = 4; i <= n ; i++)
     
 }
 
-//35
+//36
 
 int n = 5;
 
@@ -488,7 +476,7 @@ Console.WriteLine(a1);
 Console.WriteLine(a2);
 Console.WriteLine(a3);
 
-//36
+//37
 
 int n = 5;
 int k = 2;
@@ -503,19 +491,6 @@ for (int i = 1; i <= n; i++)
         f2 *= i;
     }
     f1 += f2;
-}
-
-Console.WriteLine(f1);
-
-//37 
-
-int n = 5;
-
-double f1 = 0;
-
-for (int i = 1; i <= n; i++)
-{
-    f1 += Math.Pow(i, n - i + 1);
 }
 
 Console.WriteLine(f1);
