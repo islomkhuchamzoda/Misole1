@@ -92,6 +92,140 @@ for (int i = 1; i <n ; i++)
 {
     b += 1.0 / i;
 }
-Console.WriteLine(b);*/
-//
+Console.WriteLine(b);
+//11
+
+int n = 5;
+
+int f1 = 0;
+
+for (int i = n; i <= 2 * n; i++)
+{
+    f1 = f1 + i + i;
+    Console.WriteLine(f1);
+}
+
+
+//12
+
+int n = 5;
+
+double f1 = 1;
+
+for (int i = 1; i <= n; i++)
+{
+    f1 = f1 * (1 + i / 10.0);
+    Console.WriteLine(f1);
+}
+
+//13
+
+int n = 5;
+
+double f1 = 0;
+
+for (int i = 1; i <=n; i++)
+{
+    f1 += Math.Pow(1, i + 1) * (1 + i / 10.0);
+   Console.WriteLine(f1);
+}
+//14
+
+int n = 5;
+
+int b = 0 ;
+
+for (int i = 1; i <n ; i++)
+{
+    b = b + (2 * i - 1);
+    Console.WriteLine(b);
+}
+//15
+
+int n = 5;
+int b = 3;
+
+for (int i = 1; i < n ; i++)
+{
+    b = b * n;
+    Console.WriteLine(b);
+}
+//16
+
+int a = 5;
+int b = 3;
+
+double c = 1;
+
+for (int i = 1; i < a ; i++)
+{
+    b = b * a;
+    Console.WriteLine(b);
+}
+
+//17 
+
+int a = 5; 
+int b = 0;
+
+double c = 1;
+double d = 1;
+
+for (int i = 1; i <=a ; i++)
+{
+    c = c * a;
+    d = d + c;
+}
+
+Console.WriteLine(c);
+
+//18 
+
+int n = 5; 
+int b = 3;
+
+double c = 1;
+double d = 1;
+
+for (int i = 1; i <= n; i++)
+{
+    c = c * n;
+    d = d + Math.Pow(1, i) * i;
+}
+
+Console.WriteLine(d);
+
+//19 
+
+int n = 5;
+
+double a = 1;
+
+for (int i = 1; i <=n; i++)
+{
+    a = a * i;
+}
+
+Console.WriteLine(a);
+
+//20 
+
+int a = 5;
+
+double c = 1;
+double d = 1;
+
+for (int i = 1; i <=a; i++)
+{
+    c = c * i;
+    d = d + c;
+}
+
+Console.WriteLine(d);*/
+
+
+
+
+
+
 
