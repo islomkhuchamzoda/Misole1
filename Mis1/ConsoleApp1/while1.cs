@@ -134,9 +134,152 @@ while (k * 3 < n)
     k++;
 }
 
-Console.WriteLine(k);*/
+Console.WriteLine(k);
 
+//11 
 
+int n = 25;
+int k = 0;
+int f = 0;
+while (f < n)
+{
+    k++;
+    f += k;
+}
+
+Console.WriteLine(f);
+Console.WriteLine(n);
+
+//12
+
+int n = 20;
+int k = 0;
+int f = 0;
+
+while (f < n)
+{
+    k++;
+    f *= k;
+}
+
+Console.WriteLine(k);
+Console.WriteLine(f);
+
+//13
+
+double n = 10;
+
+int k = 0;
+double f = 0;
+
+while (f <= n)
+{
+    k++;
+    f += 1.0 / k;
+}
+
+Console.WriteLine(k);
+Console.WriteLine(f);
+//14
+
+int n = 20;
+
+int k = 0;
+double f = 0;
+
+while (f + 1.0 / (k + 1  ) <= n)
+{
+    k++;
+    f+=1.0 / k;
+}
+
+Console.WriteLine(k);
+Console.WriteLine(f);
+
+//15
+
+int p = 10; 
+int s = 1000;
+int k = 0;
+
+while (s <= 1100)
+{
+    s += s * p / 100;
+    k++;
+}
+
+Console.WriteLine(k);
+Console.WriteLine(s);
+//16 
+
+int P = 10;
+int S = 50;
+int K = 0;
+
+while (S <= 200)
+{
+    S += S * P / 150;
+    K++;
+}
+
+Console.WriteLine(K);
+Console.WriteLine(S);
+
+//17 
+
+int n = 12345;
+
+while (n > 0)
+{
+    Console.WriteLine(n % 10);
+    n /= 10;
+}
+
+//18
+
+int n = 12345;
+
+int F1 = 0; 
+int f2 = 0;   
+
+while (n > 0)
+{
+    F1 += n % 10;
+    f2++;
+    n /= 10;
+}
+
+Console.WriteLine( F1 );
+Console.WriteLine( f2 );
+
+//19 
+
+int n = 12345;
+
+while (n > 0)
+{
+    Console.WriteLine(n % 10);
+    n /= 10;
+}
+
+//20
+
+int n = 12345;
+bool f1 = false; 
+
+while (n > 0)
+{
+    if (n % 10 == 2)
+    {
+        f1 = true;
+    }
+    n /= 10;
+}
+if (f1)
+    Console.WriteLine("TRUE");
+else
+    Console.WriteLine("FALSE");*/
+//21
 
 
 
