@@ -7,7 +7,7 @@ do
 }
 while (a >= 0);
 
-Console.WriteLine(a); 
+Console.WriteLine(a);
 //2
 int a = 15;
 int b = 5;
@@ -51,7 +51,7 @@ else
 {
     Console.WriteLine("FALSE");
 }
-//5 
+//5
 
 int n  = 15;
 int k = 0;
@@ -63,7 +63,7 @@ while (n > 1)
 }
 
 Console.WriteLine(k);
-//6 
+//6
 int n = 10;
 
 int k = 1;
@@ -97,7 +97,7 @@ int k = 5;
 while (true)
 {
     if (k * k >= n)
-    { 
+    {
         Console.WriteLine(--k);
         break;
     }
@@ -106,7 +106,7 @@ while (true)
 
 Console.WriteLine(k);
 
-//9 
+//9
 
 int n = 15;
 
@@ -121,7 +121,7 @@ while (k <= n)
 
 Console.WriteLine(k);
 
-//10 
+//10
 
 int n = 25;
 
@@ -136,7 +136,7 @@ while (k * 3 < n)
 
 Console.WriteLine(k);
 
-//11 
+//11
 
 int n = 25;
 int k = 0;
@@ -198,7 +198,7 @@ Console.WriteLine(f);
 
 //15
 
-int p = 10; 
+int p = 10;
 int s = 1000;
 int k = 0;
 
@@ -210,7 +210,7 @@ while (s <= 1100)
 
 Console.WriteLine(k);
 Console.WriteLine(s);
-//16 
+//16
 
 int P = 10;
 int S = 50;
@@ -225,7 +225,7 @@ while (S <= 200)
 Console.WriteLine(K);
 Console.WriteLine(S);
 
-//17 
+//17
 
 int n = 12345;
 
@@ -239,8 +239,8 @@ while (n > 0)
 
 int n = 12345;
 
-int F1 = 0; 
-int f2 = 0;   
+int F1 = 0;
+int f2 = 0;
 
 while (n > 0)
 {
@@ -252,7 +252,7 @@ while (n > 0)
 Console.WriteLine( F1 );
 Console.WriteLine( f2 );
 
-//19 
+//19
 
 int n = 12345;
 
@@ -265,7 +265,7 @@ while (n > 0)
 //20
 
 int n = 12345;
-bool f1 = false; 
+bool f1 = false;
 
 while (n > 0)
 {
@@ -278,8 +278,185 @@ while (n > 0)
 if (f1)
     Console.WriteLine("TRUE");
 else
-    Console.WriteLine("FALSE");*/
+    Console.WriteLine("FALSE");
 //21
 
+int n = 12353;
+bool f = false;
+while (n > 0 && f)
+{
+    if (n % 10 % 2 ==1)
+    {
+        f = true;
+    }
+    n /= 10;
+}
+
+Console.WriteLine(f);
+//22
+
+int n = 7;
+int i = 2;
+bool f = true;
+while ( i  <  n)
+{
+    if (n % i == 0)
+    {
+        f = false;
+        break;
+    }
+    i++;
+}
+
+Console.WriteLine(f);
+
+//23
+int n = 25;
+int f = 15;
+
+while (f != 0)
+{
+    int f1 = n % f;
+    n = f;
+    f = f1;
+}
+
+Console.Write("NOD > " );
+Console.WriteLine(n);
+//24
+
+int n = 3;
+
+int f1 = 1;
+int f2 = 1;
+int f = 1;
+
+while (f < n)
+{
+    f = f1 + f2;
+    f1 = f2;
+    f2 = f;
+}
+
+Console.WriteLine(f == n);
+//25
+
+int n = 55;
+
+int f1 = 1;
+int f2 = 1;
+int f = 1;
+
+while (f <= n)
+{
+    f = f1 + f2;
+    f1 = f2;
+    f2 = f;
+}
+
+Console.WriteLine(f);
+//26
+
+int n = 2;
+
+int f1 = 1;
+int f2 = 1;
+int f = 1;
+
+while (f <0)
+{
+    f = f1 + f2;
+    f1 = f2;
+    f2 =f;
+}
+
+Console.WriteLine(f);
+//27
+
+int n = 55;
+
+int f1 = 1;
+int f2 = 1;
+int f = 1;
+int k = 2;
+
+while (f < n)
+{
+    f = f1 + f2;
+    f1 = f2;
+    f2 = f;
+    k++;
+}
+
+Console.WriteLine(k);
+//28 
+
+double f1 = 10 ;
+
+int k = 2;
+double a = 2;         
+double a1 = 2 + 1 / a; 
+
+while (Math.Abs(a1 - a) >= f1)
+{
+    a = a1;
+    a1 = 2 + 1 / a1;
+    k++;
+}
+
+Console.WriteLine(k);
+Console.WriteLine(a1);
+Console.WriteLine(a);
+//29 
+
+double f1 =15;
+
+double a2 = 1; 
+double a1 = 2; 
+double a = (a2 + 2 * a1) / 3; 
+int k = 3;
+
+while (Math.Abs(a - a1) >= 15)
+{
+    a2 = a1;
+    a1 = a;
+    a = (a2 + 2 * a1) / 3;
+    k++;
+}
+
+Console.WriteLine( k);
+Console.WriteLine( a1);
+Console.WriteLine( a);
+//30 
+
+int a = 15;
+int b = 10;
+int c = 5;
+
+double A1 = a;
+int A2 = 0;
+while (A1 >= c)
+{
+    A1 -= c;
+    A2++;
+}
 
 
+double B1 = b;
+int B2 = 0;
+while (B1 >= c)
+{
+    B1 -= c;
+    B2++;
+}
+
+int A3 = 0;
+int i = 0;
+while (i < A2)
+{
+    A3 
+        += B2;
+    i++;
+}
+
+Console.WriteLine(A3);
